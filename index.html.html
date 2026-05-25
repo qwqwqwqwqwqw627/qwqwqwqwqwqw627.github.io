@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wild Bean Cafe Radom</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="#menu">Menu</a>
+  <a href="#lokalizacja">Lokalizacja</a>
+  <a href="#kontakt">Kontakt</a>
+  <a href="#rejestracja">Rejestracja</a>
+</nav>
+
+<div class="header">
+  <h1>☕ Wild Bean Cafe</h1>
+  <p>ul. Kazimierza Kelles-Krauza 1B · 26-600 Radom</p>
+  <p style="color:white; margin-top:12px;">⏰ Czynne 24/7 &nbsp;|&nbsp; ☕ Świeżo mielona kawa &nbsp;|&nbsp; 🥪 Hot Grill &nbsp;|&nbsp; 📶 Darmowe Wi-Fi</p>
+</div>
+
+<!-- MENU -->
+<div class="sekcja" id="menu">
+  <h2>🍽️ Nasze menu</h2>
+  <p style="font-size:14px; color:#666;">Świeżo mielona kawa, gorące przekąski i słodkości — wszystko czego potrzebujesz w podróży lub na przerwie.</p>
+  <div class="tabs">
+    <input type="radio" name="t" id="t1" checked><label for="t1">☕ Kawa</label>
+    <input type="radio" name="t" id="t2"><label for="t2">🧊 Zimne napoje</label>
+    <input type="radio" name="t" id="t3"><label for="t3">🥪 Hot Grill</label>
+    <input type="radio" name="t" id="t4"><label for="t4">🍪 Słodkości</label>
+    <div class="tab-content" id="p1">
+      <table>
+        <tr><th>Nazwa</th><th>Opis</th><th>Cena</th></tr>
+        <tr><td>Espresso</td><td>Intensywne, świeżo mielone ziarna arabiki</td><td class="cena">od 5,99 zł</td></tr>
+        <tr><td>Americano</td><td>Espresso z dodatkiem gorącej wody</td><td class="cena">od 6,99 zł</td></tr>
+        <tr><td>Cappuccino <span class="badge">Bestseller</span></td><td>Espresso z kremową pianką mleczną</td><td class="cena">od 8,49 zł</td></tr>
+        <tr><td>Latte Macchiato</td><td>Delikatne espresso z dużą ilością spienionego mleka</td><td class="cena">od 9,49 zł</td></tr>
+        <tr><td>Flat White</td><td>Podwójne espresso z aksamitnym mlekiem</td><td class="cena">od 9,99 zł</td></tr>
+        <tr><td>Latte Caramel / Wanilia</td><td>Kawa z mlekiem i syropem smakowym</td><td class="cena">od 10,49 zł</td></tr>
+        <tr><td>Gorąca czekolada</td><td>Kremowa, gęsta czekolada z pianką</td><td class="cena">od 9,99 zł</td></tr>
+        <tr><td>Herbata (różne smaki)</td><td>Czarne, zielone, owocowe</td><td class="cena">od 5,49 zł</td></tr>
+      </table>
+    </div>
+    <div class="tab-content" id="p2">
+      <table>
+        <tr><th>Nazwa</th><th>Opis</th><th>Cena</th></tr>
+        <tr><td>Iced Latte <span class="badge">Nowość</span></td><td>Espresso z lodem i mlekiem</td><td class="cena">od 10,99 zł</td></tr>
+        <tr><td>Frappe / Blended</td><td>Mrożona kawa z bitą śmietaną</td><td class="cena">od 11,99 zł</td></tr>
+        <tr><td>Cold Brew</td><td>Kawa parzona na zimno przez 12 godzin</td><td class="cena">od 10,49 zł</td></tr>
+        <tr><td>Soki, wody, napoje</td><td>Szeroki wybór napojów w butelkach</td><td class="cena">od 3,99 zł</td></tr>
+      </table>
+    </div>
+    <div class="tab-content" id="p3">
+      <table>
+        <tr><th>Nazwa</th><th>Opis</th><th>Cena</th></tr>
+        <tr><td>Hot Dog klasyczny</td><td>Parówka w bułce, musztarda, ketchup</td><td class="cena">od 7,99 zł</td></tr>
+        <tr><td>Tortilla z kurczakiem <span class="badge">Bestseller</span></td><td>Grillowany kurczak, warzywa, sos</td><td class="cena">od 13,99 zł</td></tr>
+        <tr><td>Kanapka Selekcja Makłowicz</td><td>Wyjątkowe zestawienie smaków według receptury</td><td class="cena">od 14,99 zł</td></tr>
+        <tr><td>Panini z szynką i serem</td><td>Ciepła kanapka na chrupiącym pieczywie</td><td class="cena">od 11,99 zł</td></tr>
+        <tr><td>Zapiekanka</td><td>Klasyczna zapiekanka z pieczarkami i serem</td><td class="cena">od 9,99 zł</td></tr>
+        <tr><td>Parówka w cieście</td><td>Chrupiące ciasto z soczystą parówką</td><td class="cena">od 6,99 zł</td></tr>
+      </table>
+    </div>
+    <div class="tab-content" id="p4">
+      <table>
+        <tr><th>Nazwa</th><th>Opis</th><th>Cena</th></tr>
+        <tr><td>Muffin (różne smaki)</td><td>Czekoladowy, jagodowy, waniliowy</td><td class="cena">od 5,99 zł</td></tr>
+        <tr><td>Croissant maślany</td><td>Klasyczny kruchy rogalik</td><td class="cena">od 4,99 zł</td></tr>
+        <tr><td>Donut</td><td>Pączek z polewą – różne smaki</td><td class="cena">od 4,49 zł</td></tr>
+        <tr><td>Ciastka i batoniki</td><td>Szeroki wybór słodkich przekąsek</td><td class="cena">od 2,99 zł</td></tr>
+      </table>
+    </div>
+  </div>
+  <p style="font-size:12px; color:#999; font-style:italic; margin-top:8px;">* Ceny orientacyjne, mogą ulec zmianie.</p>
+</div>
+
+<hr>
+
+<!-- LOKALIZACJA -->
+<div class="sekcja" id="lokalizacja">
+  <h2>📍 Lokalizacja</h2>
+  <p style="font-size:14px; color:#666;">Jesteśmy na stacji bp przy ul. Kelles-Krauza — łatwy zjazd, duży parking, otwarci całą dobę.</p>
+  <iframe src="https://maps.google.com/maps?q=Wild+Bean+Cafe+Kelles-Krauza+1B+Radom&output=embed" allowfullscreen loading="lazy"></iframe>
+  <div class="grid4">
+    <div class="kafelek"><div class="ikona">📌</div><b>Adres</b>ul. K. Kelles-Krauza 1B<br>26-600 Radom</div>
+    <div class="kafelek"><div class="ikona">🕐</div><b>Godziny</b>Czynne całą dobę<br>7 dni w tygodniu</div>
+    <div class="kafelek"><div class="ikona">🚗</div><b>Parking</b>Bezpłatny<br>przy stacji BP</div>
+    <div class="kafelek"><div class="ikona">♿</div><b>Dostępność</b>Podjazd dla wózków<br>Toalety dla gości</div>
+  </div>
+</div>
+
+<hr>
+
+<!-- KONTAKT -->
+<div class="sekcja" id="kontakt">
+  <h2>📞 Kontakt</h2>
+  <p style="font-size:14px; color:#666;">Masz pytanie? Napisz lub zadzwoń. Chętnie pomożemy.</p>
+  <div class="grid2">
+    <div class="karta">
+      <h3>Dane kontaktowe</h3>
+      <p>📌 ul. K. Kelles-Krauza 1B, 26-600 Radom</p>
+      <p>📞 <a href="tel:+48483xxxxxx">+48 48 XXX XX XX</a></p>
+      <p>✉️ <a href="mailto:konsument@bp.com">konsument@bp.com</a></p>
+      <p>👍 <a href="https://facebook.com/bp.polska" target="_blank">@bp.polska</a></p>
+    </div>
+    <div class="karta">
+      <h3>Godziny otwarcia</h3>
+      <table style="margin-top:0;">
+        <tr><td>Poniedziałek</td><td class="zielony">24h – całą dobę</td></tr>
+        <tr><td>Wtorek</td><td class="zielony">24h – całą dobę</td></tr>
+        <tr><td>Środa</td><td class="zielony">24h – całą dobę</td></tr>
+        <tr><td>Czwartek</td><td class="zielony">24h – całą dobę</td></tr>
+        <tr><td>Piątek</td><td class="zielony">24h – całą dobę</td></tr>
+        <tr><td>Sobota</td><td class="zielony">24h – całą dobę</td></tr>
+        <tr><td>Niedziela</td><td class="zielony">24h – całą dobę</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="baner">
+    <h4>☕ Program lojalnościowy BPme Rewards</h4>
+    <p>Zbieraj punkty za każdą kawę i paliwo. Pobierz aplikację BPme i korzystaj z rabatów oraz darmowych produktów.</p>
+  </div>
+</div>
+
+<hr>
+
+<!-- REJESTRACJA -->
+<div class="sekcja" id="rejestracja">
+  <h2>📝 Rejestracja</h2>
+  <div class="grid2" style="align-items:start;">
+    <div>
+      <h3 style="color:#6b3a10;">Dlaczego warto się zarejestrować?</h3>
+      <p style="font-size:13px; color:#666;">Dołącz do programu lojalnościowego i korzystaj z ekskluzywnych korzyści.</p>
+      <ul style="font-size:13px; line-height:2.1;">
+        <li>Ekskluzywne zniżki i oferty specjalne</li>
+        <li>Punkty za każdy zakup – wymieniaj na nagrody</li>
+        <li>Powiadomienia o nowościach w menu</li>
+        <li>Urodzinowa niespodzianka ☕</li>
+        <li>Dostęp do aplikacji BPme Rewards</li>
+      </ul>
+    </div>
+    <div class="form">
+      <div class="row2">
+        <div><label>Imię *</label><input type="text" placeholder="Jan"></div>
+        <div><label>Nazwisko *</label><input type="text" placeholder="Kowalski"></div>
+      </div>
+      <label>Adres e-mail *</label><input type="email" placeholder="jan@example.com">
+      <label>Telefon</label><input type="tel" placeholder="+48 500 000 000">
+      <div class="row2">
+        <div><label>Data urodzenia</label><input type="date"></div>
+        <div><label>Ulubiony napój</label>
+          <select>
+            <option>— wybierz —</option>
+            <option>Cappuccino</option><option>Latte</option><option>Espresso</option>
+            <option>Americano</option><option>Flat White</option><option>Iced Latte</option>
+            <option>Gorąca czekolada</option><option>Herbata</option>
+          </select>
+        </div>
+      </div>
+      <label>Uwagi</label><textarea placeholder="Napisz cokolwiek..."></textarea>
+      <div class="chk"><input type="checkbox"><span>Zgadzam się na otrzymywanie informacji marketingowych od bp/Wild Bean Cafe.</span></div>
+      <div class="chk"><input type="checkbox"><span>Zapoznałem/am się z <a href="https://www.bp.com/pl_pl/poland/home/ochrona_prywatnosci.html" target="_blank">Polityką Prywatności</a> bp i akceptuję regulamin. *</span></div>
+      <button class="btn">Zarejestruj się</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <strong>Wild Bean Cafe · Radom</strong><br>
+  ul. Kazimierza Kelles-Krauza 1B · 26-600 Radom · Czynne 24/7<br><br>
+  Kawiarnia na stacji <a href="https://www.bp.com/pl_pl/poland/home.html" target="_blank">bp</a> ·
+  <a href="https://www.bp.com/pl_pl/poland/home/ochrona_prywatnosci.html" target="_blank">Polityka prywatności</a> ·
+  Ceny orientacyjne, mogą ulec zmianie.
+</footer>
+
+</body>
+</html>
